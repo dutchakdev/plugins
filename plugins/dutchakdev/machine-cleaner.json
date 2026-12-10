@@ -1,0 +1,18 @@
+{
+  "id": "dutchakdev/machine-cleaner",
+  "artifact": {
+    "kind": "git",
+    "remote": "https://github.com/dutchakdev/paseo-plugin-machine-cleaner.git",
+    "commit": "2470c7f44a7fc42e9c19c04a613d04f6fa42441a"
+  },
+  "repository": {
+    "url": "https://github.com/dutchakdev/paseo-plugin-machine-cleaner",
+    "commit": "2470c7f44a7fc42e9c19c04a613d04f6fa42441a"
+  },
+  "categories": [
+    "daemon-management",
+    "git"
+  ],
+  "submittedAt": "2026-12-10T16:35:00Z",
+  "submittedBy": "dutchakdev"
+}
